@@ -1,0 +1,7 @@
+{
+  "app": { "name": "Travelu", "tagline": "您的尼泊尔AI旅行伙伴" },
+  "tabs": { "planner": "规划", "maps": "地图", "assistant": "助手", "discover": "发现", "settings": "设置" },
+  "planner": { "title": "旅行规划", "newTrip": "新旅行", "destination": "目的地", "duration": "天数", "budget": "预算 (卢比)", "generate": "生成行程" },
+  "assistant": { "title": "旅行助手", "placeholder": "问我任何关于尼泊尔的事...", "send": "发送" },
+  "common": { "loading": "加载中...", "error": "错误", "save": "保存", "cancel": "取消" }
+}

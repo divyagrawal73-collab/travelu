@@ -1,0 +1,7 @@
+{
+  "app": { "name": "ट्रैवलु", "tagline": "नेपाल के लिए आपका AI यात्रा साथी" },
+  "tabs": { "planner": "योजनाकार", "maps": "मानचित्र", "assistant": "सहायक", "discover": "खोजें", "settings": "सेटिंग्स" },
+  "planner": { "title": "यात्रा योजनाकार", "newTrip": "नई यात्रा", "destination": "गंतव्य", "duration": "अवधि (दिन)", "budget": "बजट (रु)", "generate": "यात्रा योजना बनाएं" },
+  "assistant": { "title": "यात्रा सहायक", "placeholder": "नेपाल के बारे में कुछ पूछें...", "send": "भेजें" },
+  "common": { "loading": "लोड हो रहा है...", "error": "त्रुटि", "save": "सेव करें", "cancel": "रद्द करें" }
+}

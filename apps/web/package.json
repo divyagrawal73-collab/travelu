@@ -1,0 +1,29 @@
+{
+  "name": "@travelu/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "expo start --web",
+    "build": "expo export -p web",
+    "start": "npx serve dist"
+  },
+  "dependencies": {
+    "@travelu/core": "workspace:*",
+    "@travelu/ai": "workspace:*",
+    "@travelu/data": "workspace:*",
+    "@travelu/ui": "workspace:*",
+    "@travelu/planner": "workspace:*",
+    "@travelu/assistant": "workspace:*",
+    "@travelu/discover": "workspace:*",
+    "@travelu/i18n": "workspace:*",
+    "expo": "~52.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.6",
+    "react-native-web": "~0.19.0"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.0",
+    "typescript": "^5.7.0"
+  }
+}

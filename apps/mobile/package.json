@@ -1,0 +1,44 @@
+{
+  "name": "@travelu/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "dev": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@travelu/core": "workspace:*",
+    "@travelu/ai": "workspace:*",
+    "@travelu/data": "workspace:*",
+    "@travelu/ui": "workspace:*",
+    "@travelu/planner": "workspace:*",
+    "@travelu/maps": "workspace:*",
+    "@travelu/assistant": "workspace:*",
+    "@travelu/guide": "workspace:*",
+    "@travelu/budget": "workspace:*",
+    "@travelu/discover": "workspace:*",
+    "@travelu/booking": "workspace:*",
+    "@travelu/i18n": "workspace:*",
+    "expo": "~52.0.0",
+    "expo-router": "~4.0.0",
+    "expo-linking": "~7.0.0",
+    "expo-constants": "~17.0.0",
+    "expo-font": "~13.0.0",
+    "expo-splash-screen": "~0.29.0",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-native": "0.76.6",
+    "react-native-safe-area-context": "4.14.1",
+    "react-native-screens": "~4.4.0",
+    "react-native-reanimated": "~3.16.0",
+    "react-native-gesture-handler": "~2.20.0"
+  },
+  "devDependencies": {
+    "@types/react": "~18.3.0",
+    "typescript": "^5.7.0"
+  }
+}

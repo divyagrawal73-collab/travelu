@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Travelu Web",
+    "slug": "travelu-web",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./public/favicon.png"
+    }
+  }
+}

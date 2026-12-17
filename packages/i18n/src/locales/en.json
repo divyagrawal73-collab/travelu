@@ -1,0 +1,11 @@
+{
+  "app": { "name": "Travelu", "tagline": "Your AI Travel Companion for Nepal" },
+  "tabs": { "planner": "Planner", "maps": "Maps", "assistant": "Assistant", "discover": "Discover", "settings": "Settings" },
+  "planner": { "title": "Trip Planner", "newTrip": "New Trip", "editTrip": "Edit Trip", "destination": "Destination", "duration": "Duration (days)", "budget": "Budget (NPR)", "startDate": "Start Date", "generate": "Generate Itinerary", "regenerating": "Generating..." },
+  "maps": { "title": "Maps", "downloadOffline": "Download Offline Map", "tracking": "Tracking", "startTracking": "Start Tracking", "stopTracking": "Stop Tracking" },
+  "assistant": { "title": "Travel Assistant", "placeholder": "Ask me anything about Nepal...", "send": "Send" },
+  "discover": { "title": "Discover Nepal", "trailOfTheDay": "Trail of the Day", "hiddenGems": "Hidden Gems", "seasonal": "Best Time to Visit" },
+  "settings": { "title": "Settings", "language": "Language", "currency": "Currency", "notifications": "Notifications" },
+  "budget": { "title": "Budget Tracker", "addExpense": "Add Expense", "total": "Total", "spent": "Spent", "remaining": "Remaining" },
+  "common": { "loading": "Loading...", "error": "Error", "retry": "Retry", "save": "Save", "cancel": "Cancel", "delete": "Delete", "edit": "Edit", "back": "Back", "next": "Next" }
+}

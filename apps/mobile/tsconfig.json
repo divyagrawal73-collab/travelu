@@ -1,0 +1,51 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@travelu/core": [
+        "../../packages/core/src"
+      ],
+      "@travelu/ai": [
+        "../../packages/ai/src"
+      ],
+      "@travelu/data": [
+        "../../packages/data/src"
+      ],
+      "@travelu/ui": [
+        "../../packages/ui/src"
+      ],
+      "@travelu/maps": [
+        "../../packages/features/maps/src"
+      ],
+      "@travelu/planner": [
+        "../../packages/features/planner/src"
+      ],
+      "@travelu/assistant": [
+        "../../packages/features/assistant/src"
+      ],
+      "@travelu/guide": [
+        "../../packages/features/guide/src"
+      ],
+      "@travelu/budget": [
+        "../../packages/features/budget/src"
+      ],
+      "@travelu/discover": [
+        "../../packages/features/discover/src"
+      ],
+      "@travelu/booking": [
+        "../../packages/features/booking/src"
+      ],
+      "@travelu/i18n": [
+        "../../packages/i18n/src"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx"
+  ]
+}

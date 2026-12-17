@@ -1,0 +1,11 @@
+{
+  "app": { "name": "ट्राभेलु", "tagline": "नेपालको लागि तपाईंको AI यात्रा साथी" },
+  "tabs": { "planner": "योजनाकार", "maps": "नक्सा", "assistant": "सहायक", "discover": "खोज्नुहोस्", "settings": "सेटिङ" },
+  "planner": { "title": "यात्रा योजनाकार", "newTrip": "नयाँ यात्रा", "editTrip": "यात्रा सम्पादन", "destination": "गन्तव्य", "duration": "अवधि (दिन)", "budget": "बजेट (रु)", "startDate": "सुरु मिति", "generate": "यात्रा योजना बनाउनुहोस्", "regenerating": "बनाइँदै..." },
+  "maps": { "title": "नक्सा", "downloadOffline": "अफलाइन नक्सा डाउनलोड", "tracking": "ट्र्याकिङ", "startTracking": "ट्र्याकिङ सुरु", "stopTracking": "ट्र्याकिङ रोक्नुहोस्" },
+  "assistant": { "title": "यात्रा सहायक", "placeholder": "नेपालबारे मलाई केही सोध्नुहोस्...", "send": "पठाउनुहोस्" },
+  "discover": { "title": "नेपाल खोज्नुहोस्", "trailOfTheDay": "आजको बाटो", "hiddenGems": "लुकेका रत्नहरू", "seasonal": "घुम्नको लागि राम्रो समय" },
+  "settings": { "title": "सेटिङ", "language": "भाषा", "currency": "मुद्रा", "notifications": "सूचना" },
+  "budget": { "title": "बजेट ट्र्याकर", "addExpense": "खर्च थप्नुहोस्", "total": "जम्मा", "spent": "खर्च", "remaining": "बाँकी" },
+  "common": { "loading": "लोड हुँदै...", "error": "त्रुटि", "retry": "पुन: प्रयास", "save": "सेभ गर्नुहोस्", "cancel": "रद्द गर्नुहोस्", "delete": "मेटाउनुहोस्", "edit": "सम्पादन", "back": "पछाडि", "next": "अर्को" }
+}
